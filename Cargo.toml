@@ -8,7 +8,6 @@ edition = "2024"
 rust-version = "1.85"
 license = "GPL-3.0"
 repository = "https://github.com/opensource-nepal/cocox"
-homepage = "https://github.com/opensource-nepal/cocox"
 documentation = "https://github.com/opensource-nepal/cocox"
 
 [[bin]]
